@@ -1,0 +1,14 @@
+[
+  {"id": "nhap-key", "ten": "Nhập key AI", "thu_tu": 1, "trang_thai": "xong"},
+  {"id": "bat-dau", "ten": "Trang bắt đầu", "thu_tu": 2, "trang_thai": "xong"},
+  {"id": "chon-huong", "ten": "Chọn hướng đi", "thu_tu": 3, "trang_thai": "xong"},
+  {"id": "kho-khung", "ten": "Kho khung mẫu", "thu_tu": 4, "trang_thai": "xong"},
+  {"id": "them-khung", "ten": "Thêm khung mẫu", "thu_tu": 5, "trang_thai": "xong"},
+  {"id": "du-an-cu", "ten": "Làm tiếp dự án cũ", "thu_tu": 6, "trang_thai": "xong"},
+  {"id": "chat-tao-giao-dien", "ten": "Trò chuyện với AI để tạo giao diện", "thu_tu": 7, "trang_thai": "xong"},
+  {"id": "danh-sach-chuc-nang", "ten": "Danh sách nút chức năng", "thu_tu": 8, "trang_thai": "xong"},
+  {"id": "che-do-thu", "ten": "Chế độ Thử", "thu_tu": 9, "trang_thai": "xong"},
+  {"id": "che-do-sua", "ten": "Chế độ Sửa", "thu_tu": 10, "trang_thai": "xong"},
+  {"id": "tai-ve", "ten": "Tải giao diện về", "thu_tu": 11, "trang_thai": "xong"},
+  {"id": "trien-khai-y-tuong", "ten": "Triển khai ý tưởng", "thu_tu": 12, "trang_thai": "xong"}
+]

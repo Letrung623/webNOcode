@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>webNOcode – Tự làm web cho quán của bạn</title>
+<link rel="stylesheet" href="base.css">
+</head>
+<body>
+
+<section data-page data-id="trang-bat-dau" data-feature="bat-dau">
+  <header class="dau-trang" data-id="dau-trang-bat-dau" data-feature="chung">
+    <div class="hang-gian">
+      <div class="logo-chu" data-id="logo-bat-dau" data-feature="chung">web<b>NO</b>code</div>
+      <span class="chu-phu" data-id="loi-chao-bat-dau" data-feature="chung">Xin chào, chủ quán 👋</span>
+    </div>
+  </header>
+  <div class="man-giua" data-id="vung-bat-dau" data-feature="bat-dau">
+    <span class="nhan" data-id="nhan-khong-code" data-feature="bat-dau">🌱 Không cần biết code</span>
+    <h1 data-id="tieu-de-bat-dau" data-feature="bat-dau">Bạn muốn làm gì hôm nay?</h1>
+    <p class="chu-phu" data-id="mo-ta-bat-dau" data-feature="bat-dau">Chọn một việc để bắt đầu. Mọi bước còn lại đã có AI đi cùng bạn.</p>
+    <div class="the o-key" data-id="o-key-ai" data-feature="nhap-key" data-step="nhap-key:1">
+      <div class="hang-gian">
+        <b data-id="tieu-de-key" data-feature="nhap-key">🔑 Key AI của bạn</b>
+        <span class="nhan nhan-cho" data-id="trang-thai-key" data-feature="nhap-key">Chưa có key</span>
+      </div>
+      <p class="chu-phu" data-id="mo-ta-key" data-feature="nhap-key">Dán key AI vào đây để AI làm việc cùng bạn. Key chỉ dùng cho web của bạn.</p>
+      <div class="hang">
+        <input class="o-dien" type="password" placeholder="Dán key AI, ví dụ: sk-ant-…" data-id="o-nhap-key" data-feature="nhap-key" data-step="nhap-key:2">
+        <button class="nut" type="button" data-id="nut-luu-key" data-feature="nhap-key" data-step="nhap-key:3" data-action="thong-bao" data-message="Đã lưu key, bạn bắt đầu được rồi">Lưu</button>
+      </div>
+    </div>
+    <div class="cap-the" data-id="cap-the-bat-dau" data-feature="bat-dau">
+      <button class="the-lon" type="button" data-id="nut-create-website" data-feature="bat-dau" data-step="bat-dau:2" data-action="chuyen-trang" data-target="trang-chon-huong">
+        <span class="bieu-tuong">✨</span>
+        <h3>Create website</h3>
+        <span class="chu-phu">Tạo một trang web mới cho quán hoặc shop của bạn.</span>
+      </button>
+      <button class="the-lon bi-khoa" type="button" disabled data-id="nut-update-website" data-feature="bat-dau">
+        <span class="hang-gian"><span class="bieu-tuong">🛠️</span><span class="nhan nhan-cho">Sắp ra mắt</span></span>
+        <h3>Update website</h3>
+        <span class="chu-phu">Cập nhật trang web bạn đã có.</span>
+      </button>
+    </div>
+  </div>
+  <div class="o-bat-len" hidden data-id="o-chua-co-key" data-feature="nhap-key">
+    <div class="the">
+      <div class="hang-gian"><h3>🔑 Bạn chưa có key AI</h3>
+        <button class="nut-tron" type="button" data-id="nut-dong-chua-co-key" data-feature="nhap-key" data-action="dong" data-target="o-chua-co-key">✕</button></div>
+      <p class="chu-phu" style="margin:8px 0 18px">AI cần key mới làm việc được. Dán key ở Trang bắt đầu rồi quay lại nhé.</p>
+      <button class="nut" type="button" data-id="nut-ve-nhap-key" data-feature="nhap-key" data-action="chuyen-trang" data-target="trang-bat-dau">Về nhập key</button>
+    </div>
+  </div>
+</section>
+
+<section data-page hidden data-id="trang-chon-huong" data-feature="chon-huong">
+  <header class="dau-trang" data-id="dau-trang-chon-huong" data-feature="chung">
+    <div class="hang-gian">
+      <div class="hang">
+        <button class="nut-phu" type="button" data-id="nut-quay-lai-bat-dau" data-feature="chon-huong" data-action="chuyen-trang" data-target="trang-bat-dau">← Quay lại</button>
+        <div class="logo-chu" data-id="logo-chon-huong" data-feature="chung">web<b>NO</b>code</div>
+      </div>
+      <span class="chu-phu" data-id="duong-dan-chon-huong" data-feature="chon-huong">Create website</span>
+    </div>
+  </header>
+  <div class="man-giua" data-id="vung-chon-huong" data-feature="chon-huong">
+    <h1 data-id="tieu-de-chon-huong" data-feature="chon-huong">Bắt đầu từ đâu?</h1>
+    <p class="chu-phu" data-id="mo-ta-chon-huong" data-feature="chon-huong">Nên làm giao diện trước. Nếu đã có sẵn file giao diện thì vào thẳng bước 2.</p>
+    <div class="cap-the" data-id="cap-the-chon-huong" data-feature="chon-huong">
+      <button class="the-lon" type="button" data-id="the-tao-giao-dien" data-feature="chon-huong" data-step="chon-huong:2" data-action="chuyen-trang" data-target="trang-tao-giao-dien">
+        <span class="hang-gian"><span class="bieu-tuong">🎨</span><span class="nhan">Bước 1</span></span>
+        <h3>Tạo giao diện</h3>
+        <span class="chu-phu">Chọn khung mẫu, trò chuyện với AI để có giao diện ưng ý.</span>
+      </button>
+      <button class="the-lon" type="button" data-id="the-trien-khai-y-tuong" data-feature="chon-huong" data-step="chon-huong:2" data-action="chuyen-trang" data-target="trang-trien-khai">
+        <span class="hang-gian"><span class="bieu-tuong">🚀</span><span class="nhan">Bước 2</span></span>
+        <h3>Triển khai ý tưởng</h3>
+        <span class="chu-phu">Mang giao diện và giấy tờ của quán vào để AI làm tiếp.</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section data-page hidden data-id="trang-tao-giao-dien" data-feature="kho-khung chat-tao-giao-dien">
+  <header class="dau-trang" data-id="dau-trang-tao-giao-dien" data-feature="chung">
+    <div class="hang-gian">
+      <div class="hang">
+        <button class="nut-phu" type="button" data-id="nut-quay-lai-chon-huong" data-feature="kho-khung" data-action="chuyen-trang" data-target="trang-chon-huong">← Quay lại</button>
+        <div class="logo-chu" data-id="logo-tao-giao-dien" data-feature="chung">web<b>NO</b>code</div>
+      </div>
+      <span class="chu-phu" data-id="duong-dan-tao-giao-dien" data-feature="kho-khung">Bước 1 · Tạo giao diện</span>
+    </div>
+  </header>
+
+  <div class="khu-tao" data-id="khu-tao" data-feature="kho-khung chat-tao-giao-dien">
+    <div class="khu-tao-tren" data-id="kho-khung" data-feature="kho-khung">
+      <div class="hang-gian">
+        <div>
+          <h2 data-id="tieu-de-kho-khung" data-feature="kho-khung">Chọn một khung mẫu</h2>
+          <p class="chu-phu" data-id="mo-ta-kho-khung" data-feature="kho-khung">Không biết chọn gì? Cứ bỏ qua và kể với AI ở bên dưới, AI sẽ chọn giúp bạn.</p>
+        </div>
+        <button class="nut-phu" type="button" data-id="nut-mo-them-khung" data-feature="them-khung" data-step="them-khung:1" data-action="chuyen-trang" data-target="trang-them-khung">＋ Thêm khung mẫu</button>
+      </div>
+
+      <div class="hang-nhom" data-id="hang-nhom" data-feature="kho-khung" data-step="kho-khung:1">
+        <input type="radio" name="nhom" id="nhom-ban-hang" checked data-id="chon-nhom-ban-hang" data-feature="kho-khung">
+        <label class="nut-nhom" for="nhom-ban-hang" data-id="nut-nhom-ban-hang" data-feature="kho-khung">🛒 Bán hàng</label>
+        <input type="radio" name="nhom" id="nhom-quan-ly" data-id="chon-nhom-quan-ly" data-feature="kho-khung">
+        <label class="nut-nhom" for="nhom-quan-ly" data-id="nut-nhom-quan-ly" data-feature="kho-khung">📊 Quản lý</label>
+        <input type="radio" name="nhom" id="nhom-ca-nhan" data-id="chon-nhom-ca-nhan" data-feature="kho-khung">
+        <label class="nut-nhom" for="nhom-ca-nhan" data-id="nut-nhom-ca-nhan" data-feature="kho-khung">🙂 Cá nhân</label>
+        <input type="radio" name="nhom" id="nhom-dat-lich" data-id="chon-nhom-dat-lich" data-feature="kho-khung">
+        <label class="nut-nhom" for="nhom-dat-lich" data-id="nut-nhom-dat-lich" data-feature="kho-khung">📅 Đặt lịch</label>
+        <input type="radio" name="nhom" id="nhom-landing" data-id="chon-nhom-landing" data-feature="kho-khung">
+        <label class="nut-nhom" for="nhom-landing" data-id="nut-nhom-landing" data-feature="kho-khung">📣 Landing page</label>
+      </div>
+
+      <div class="luoi" data-id="luoi-khung" data-feature="kho-khung" data-step="kho-khung:2">
+        <label class="the-khung" data-nhom="ban-hang" data-id="the-khung-bh01" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-bh01" data-id="chon-khung-bh01" data-feature="kho-khung">
+          <div class="anh-nho"><div class="vach-dam"></div><div class="vach"></div><div class="hang"><div class="vach" style="flex:1;height:30px"></div><div class="vach" style="flex:1;height:30px"></div><div class="vach" style="flex:1;height:30px"></div></div></div>
+          <div class="than"><div class="ma">BH-01</div><b>Quán cà phê</b><div class="chu-phu">Menu dạng thẻ, giỏ hàng, đặt món</div></div>
+        </label>
+        <label class="the-khung" data-nhom="ban-hang" data-id="the-khung-bh02" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-bh02" data-id="chon-khung-bh02" data-feature="kho-khung">
+          <div class="anh-nho"><div class="vach-dam"></div><div class="hang"><div class="vach" style="width:40%;height:52px"></div><div class="vach" style="flex:1;height:52px"></div></div></div>
+          <div class="than"><div class="ma">BH-02</div><b>Shop đồ ăn vặt</b><div class="chu-phu">Danh mục bên trái, sản phẩm bên phải</div></div>
+        </label>
+        <label class="the-khung" data-nhom="quan-ly" data-id="the-khung-ql01" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-ql01" data-id="chon-khung-ql01" data-feature="kho-khung">
+          <div class="anh-nho" style="grid-template-columns:25% 1fr"><div class="vach-dam"></div><div><div class="vach" style="height:20px;margin-bottom:5px"></div><div class="vach" style="height:52px"></div></div></div>
+          <div class="than"><div class="ma">QL-01</div><b>Quản lý đơn hàng</b><div class="chu-phu">Thẻ số liệu, bảng đơn, bộ lọc</div></div>
+        </label>
+        <label class="the-khung" data-nhom="quan-ly" data-id="the-khung-ql02" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-ql02" data-id="chon-khung-ql02" data-feature="kho-khung">
+          <div class="anh-nho" style="grid-template-columns:25% 1fr"><div class="vach-dam"></div><div class="vach" style="height:78px"></div></div>
+          <div class="than"><div class="ma">QL-02</div><b>Quản lý kho</b><div class="chu-phu">Danh sách hàng, nhập xuất</div></div>
+        </label>
+        <label class="the-khung" data-nhom="ca-nhan" data-id="the-khung-cn01" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-cn01" data-id="chon-khung-cn01" data-feature="kho-khung">
+          <div class="anh-nho"><div class="vach-dam" style="width:40px;height:40px;border-radius:50%;margin:auto"></div><div class="vach"></div><div class="vach"></div></div>
+          <div class="than"><div class="ma">CN-01</div><b>Hồ sơ cá nhân</b><div class="chu-phu">Giới thiệu bản thân, liên hệ</div></div>
+        </label>
+        <label class="the-khung" data-nhom="ca-nhan" data-id="the-khung-cn02" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-cn02" data-id="chon-khung-cn02" data-feature="kho-khung">
+          <div class="anh-nho" style="grid-template-columns:1fr 1fr"><div class="vach"></div><div class="vach"></div><div class="vach"></div><div class="vach"></div></div>
+          <div class="than"><div class="ma">CN-02</div><b>Bộ sưu tập ảnh</b><div class="chu-phu">Lưới ảnh, câu chuyện ngắn</div></div>
+        </label>
+        <label class="the-khung" data-nhom="dat-lich" data-id="the-khung-dl01" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-dl01" data-id="chon-khung-dl01" data-feature="kho-khung">
+          <div class="anh-nho"><div class="vach-dam" style="height:8px"></div><div class="hang"><div class="vach" style="flex:1;height:54px"></div><div class="vach" style="flex:1;height:54px"></div></div></div>
+          <div class="than"><div class="ma">DL-01</div><b>Spa, tiệm tóc</b><div class="chu-phu">Chọn dịch vụ, ngày, giờ</div></div>
+        </label>
+        <label class="the-khung" data-nhom="dat-lich" data-id="the-khung-dl02" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-dl02" data-id="chon-khung-dl02" data-feature="kho-khung">
+          <div class="anh-nho" style="grid-template-columns:repeat(4,1fr)"><div class="vach"></div><div class="vach-dam"></div><div class="vach"></div><div class="vach"></div><div class="vach"></div><div class="vach"></div><div class="vach-dam"></div><div class="vach"></div></div>
+          <div class="than"><div class="ma">DL-02</div><b>Đặt bàn quán</b><div class="chu-phu">Lịch trống, giữ chỗ</div></div>
+        </label>
+        <label class="the-khung" data-nhom="landing" data-id="the-khung-lp01" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-lp01" data-id="chon-khung-lp01" data-feature="kho-khung">
+          <div class="anh-nho"><div class="vach-dam" style="height:44px"></div><div class="vach" style="width:50%;margin:auto"></div><div class="vach"></div></div>
+          <div class="than"><div class="ma">LP-01</div><b>Ra mắt món mới</b><div class="chu-phu">Ảnh lớn, nút hành động, cảm nhận</div></div>
+        </label>
+        <label class="the-khung" data-nhom="landing" data-id="the-khung-lp02" data-feature="kho-khung" data-step="kho-khung:3">
+          <input class="chon-an" type="radio" name="khung" id="chon-khung-lp02" data-id="chon-khung-lp02" data-feature="kho-khung">
+          <div class="anh-nho"><div class="vach-dam"></div><div class="vach" style="height:30px"></div><div class="vach-dam" style="width:40%"></div></div>
+          <div class="than"><div class="ma">LP-02</div><b>Chương trình khuyến mãi</b><div class="chu-phu">Đếm ngược, mã giảm giá</div></div>
+        </label>
+      </div>
+      <div class="lam-tiep" data-id="khu-lam-tiep" data-feature="du-an-cu" data-step="du-an-cu:1">
+        <h3 data-id="tieu-de-lam-tiep" data-feature="du-an-cu">Làm tiếp dự án của bạn</h3>
+        <div class="luoi" data-id="luoi-du-an" data-feature="du-an-cu">
+          <div class="o-du-an" data-id="o-du-an-gio-bien" data-feature="du-an-cu">
+            <button class="the-du-an" type="button" data-id="the-du-an-gio-bien" data-feature="du-an-cu" data-step="du-an-cu:2" data-action="chuyen-trang" data-target="trang-ban-lam-viec">
+            <div class="anh-nho"><div class="vach-dam"></div><div class="vach"></div><div class="hang"><div class="vach" style="flex:1;height:30px"></div><div class="vach" style="flex:1;height:30px"></div></div></div>
+              <div class="than"><b>Cà phê Gió Biển</b><div class="chu-phu">Khung BH-01 · 3 chức năng · sửa lần cuối hôm qua</div></div>
+          </button>
+            <div class="thanh-du-an" data-id="thanh-du-an-gio-bien" data-feature="du-an-cu">
+              <button type="button" title="Đổi tên" data-id="nut-doi-ten-du-an" data-feature="du-an-cu" data-step="du-an-cu:3" data-action="mo" data-target="o-doi-ten-du-an">✎</button>
+              <button type="button" title="Xoá dự án" data-id="nut-xoa-du-an" data-feature="du-an-cu" data-step="du-an-cu:4" data-action="mo" data-target="o-xoa-du-an">🗑</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="khu-chat-duoi" data-id="khu-chat-duoi" data-feature="chat-tao-giao-dien">
+      <label class="o-logo" data-id="o-logo" data-feature="chat-tao-giao-dien" data-step="chat-tao-giao-dien:1">
+        <input type="file" accept="image/*" data-id="chon-file-logo" data-feature="chat-tao-giao-dien">
+        <span class="bieu-tuong">⬆️</span>
+        <span class="chu-logo">LOGO</span>
+        <span class="chu-phu">Bấm hoặc kéo thả logo vào đây</span>
+      </label>
+      <div data-id="khung-chat-tao" data-feature="chat-tao-giao-dien">
+        <div class="hang" data-id="dong-khung-dang-dung" data-feature="chat-tao-giao-dien kho-khung">
+          <span class="nhan nhan-cho chip-chua-chon" data-id="chip-chua-chon" data-feature="kho-khung">Chưa chọn khung · AI sẽ chọn giúp</span>
+          <span class="nhan chip-khung" data-chip="BH-01" data-id="chip-bh01" data-feature="kho-khung">Đang dùng khung BH-01</span>
+          <span class="nhan chip-khung" data-chip="BH-02" data-id="chip-bh02" data-feature="kho-khung">Đang dùng khung BH-02</span>
+          <span class="nhan chip-khung" data-chip="QL-01" data-id="chip-ql01" data-feature="kho-khung">Đang dùng khung QL-01</span>
+          <span class="nhan chip-khung" data-chip="QL-02" data-id="chip-ql02" data-feature="kho-khung">Đang dùng khung QL-02</span>
+          <span class="nhan chip-khung" data-chip="CN-01" data-id="chip-cn01" data-feature="kho-khung">Đang dùng khung CN-01</span>
+          <span class="nhan chip-khung" data-chip="CN-02" data-id="chip-cn02" data-feature="kho-khung">Đang dùng khung CN-02</span>
+          <span class="nhan chip-khung" data-chip="DL-01" data-id="chip-dl01" data-feature="kho-khung">Đang dùng khung DL-01</span>
+          <span class="nhan chip-khung" data-chip="DL-02" data-id="chip-dl02" data-feature="kho-khung">Đang dùng khung DL-02</span>
+          <span class="nhan chip-khung" data-chip="LP-01" data-id="chip-lp01" data-feature="kho-khung">Đang dùng khung LP-01</span>
+          <span class="nhan chip-khung" data-chip="LP-02" data-id="chip-lp02" data-feature="kho-khung">Đang dùng khung LP-02</span>
+        </div>
+        <div class="dong-chat" data-id="dong-chat-tao" data-feature="chat-tao-giao-dien" data-step="chat-tao-giao-dien:2">
+          <div class="tin tin-ai">Chào bạn! Quán của bạn bán gì, và bạn muốn khách vào web để làm gì?</div>
+          <div class="tin tin-toi">Quán cà phê Gió Biển ở Nha Trang, muốn khách xem menu, đặt món mang về, biết địa chỉ quán.</div>
+          <div class="tin tin-he-thong">✅ Đã thêm chức năng: 1. Xem menu · 2. Đặt món · 3. Liên hệ</div>
+          <div class="tin tin-ai">Mình đã đủ thông tin rồi. Tạo giao diện luôn nhé?</div>
+          <div class="goi-y" data-id="goi-y-tao" data-feature="chat-tao-giao-dien" data-step="chat-tao-giao-dien:3">
+            <button class="nut" type="button" data-id="nut-dong-y-tao" data-feature="chat-tao-giao-dien" data-step="chat-tao-giao-dien:4" data-action="chuyen-trang" data-target="trang-ban-lam-viec">Đồng ý, tạo đi</button>
+            <button class="nut-phu" type="button" data-id="nut-chua-tao" data-feature="chat-tao-giao-dien" data-action="thong-bao" data-message="Bạn cứ kể thêm, AI sẽ hỏi tiếp">Khoan, mình muốn thêm</button>
+          </div>
+        </div>
+        <div class="o-go" data-id="o-go-chat-tao" data-feature="chat-tao-giao-dien">
+          <input class="o-dien" placeholder="Kể cho AI nghe về quán của bạn…" data-id="o-nhap-chat-tao" data-feature="chat-tao-giao-dien">
+          <button class="nut" type="button" data-id="nut-gui-chat-tao" data-feature="chat-tao-giao-dien" data-action="thong-bao" data-message="Đã gửi cho AI">Gửi</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="o-bat-len" hidden data-id="o-doi-ten-du-an" data-feature="du-an-cu">
+    <div class="the">
+      <div class="hang-gian"><h3>✎ Đổi tên dự án</h3>
+        <button class="nut-tron" type="button" data-id="nut-dong-doi-ten" data-feature="du-an-cu" data-action="dong" data-target="o-doi-ten-du-an">✕</button></div>
+      <input class="o-dien" style="width:100%;margin:14px 0" value="Cà phê Gió Biển" data-id="o-nhap-ten-du-an" data-feature="du-an-cu">
+      <button class="nut" type="button" data-id="nut-luu-ten-du-an" data-feature="du-an-cu" data-action="dong" data-target="o-doi-ten-du-an">Lưu tên</button>
+    </div>
+  </div>
+  <div class="o-bat-len" hidden data-id="o-xoa-du-an" data-feature="du-an-cu">
+    <div class="the">
+      <h3>⚠️ Xoá dự án "Cà phê Gió Biển"?</h3>
+      <p class="chu-phu" style="margin:8px 0 18px">Giao diện, các chức năng và cuộc trò chuyện của dự án này sẽ mất hết, không lấy lại được.</p>
+      <div class="hang">
+        <button class="nut-phu" type="button" data-id="nut-huy-xoa-du-an" data-feature="du-an-cu" data-action="dong" data-target="o-xoa-du-an">Thôi, giữ lại</button>
+        <button class="nut nut-nguy-hiem" type="button" data-id="nut-xac-nhan-xoa-du-an" data-feature="du-an-cu" data-action="dong" data-target="o-xoa-du-an">Xoá dự án</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-page hidden data-id="trang-ban-lam-viec" data-feature="danh-sach-chuc-nang che-do-thu che-do-sua tai-ve">
+  <header class="dau-trang" data-id="dau-trang-ban-lam-viec" data-feature="chung">
+    <div class="hang-gian">
+      <div class="hang">
+        <button class="nut-phu" type="button" data-id="nut-quay-lai-tao" data-feature="chung" data-action="chuyen-trang" data-target="trang-tao-giao-dien">← Quay lại</button>
+        <div class="logo-chu" data-id="logo-ban-lam-viec" data-feature="chung">web<b>NO</b>code</div>
+        <span class="chu-phu" data-id="ten-du-an" data-feature="chung">· Cà phê Gió Biển</span>
+      </div>
+      <button class="nut" type="button" data-id="nut-tai-ve" data-feature="tai-ve" data-step="tai-ve:1" data-action="mo" data-target="o-tai-ve">⬇ Tải về</button>
+    </div>
+  </header>
+
+  <div class="ban-lam-viec" data-id="ban-lam-viec" data-feature="danh-sach-chuc-nang che-do-thu che-do-sua">
+    <aside class="muc-luc" data-id="muc-luc" data-feature="danh-sach-chuc-nang">
+      <h4>Chức năng</h4>
+      <div class="dong-muc" data-id="dong-muc-menu" data-feature="danh-sach-chuc-nang">
+        <input type="radio" name="noi-bat" id="nb-menu" data-id="chon-nb-menu" data-feature="danh-sach-chuc-nang">
+        <label class="nut-muc" for="nb-menu" data-id="nut-muc-menu" data-feature="danh-sach-chuc-nang" data-step="danh-sach-chuc-nang:2"><span class="so">1</span>Xem menu</label>
+        <button class="nut-xoa-muc" type="button" title="Xoá chức năng" data-id="nut-xoa-menu" data-feature="danh-sach-chuc-nang" data-step="danh-sach-chuc-nang:4" data-action="mo" data-target="o-xoa-chuc-nang">✕</button>
+      </div>
+      <div class="dong-muc" data-id="dong-muc-dat-mon" data-feature="danh-sach-chuc-nang">
+        <input type="radio" name="noi-bat" id="nb-dat-mon" data-id="chon-nb-dat-mon" data-feature="danh-sach-chuc-nang">
+        <label class="nut-muc" for="nb-dat-mon" data-id="nut-muc-dat-mon" data-feature="danh-sach-chuc-nang" data-step="danh-sach-chuc-nang:2"><span class="so">2</span>Đặt món</label>
+        <button class="nut-xoa-muc" type="button" title="Xoá chức năng" data-id="nut-xoa-dat-mon" data-feature="danh-sach-chuc-nang" data-step="danh-sach-chuc-nang:4" data-action="mo" data-target="o-xoa-chuc-nang">✕</button>
+      </div>
+      <div class="dong-muc" data-id="dong-muc-lien-he" data-feature="danh-sach-chuc-nang">
+        <input type="radio" name="noi-bat" id="nb-lien-he" data-id="chon-nb-lien-he" data-feature="danh-sach-chuc-nang">
+        <label class="nut-muc" for="nb-lien-he" data-id="nut-muc-lien-he" data-feature="danh-sach-chuc-nang" data-step="danh-sach-chuc-nang:2"><span class="so">3</span>Liên hệ</label>
+        <button class="nut-xoa-muc" type="button" title="Xoá chức năng" data-id="nut-xoa-lien-he" data-feature="danh-sach-chuc-nang" data-step="danh-sach-chuc-nang:4" data-action="mo" data-target="o-xoa-chuc-nang">✕</button>
+      </div>
+      <input type="radio" name="noi-bat" id="nb-tat" checked data-id="chon-nb-tat" data-feature="danh-sach-chuc-nang">
+      <label class="nut-muc nut-bo" for="nb-tat" data-id="nut-bo-noi-bat" data-feature="danh-sach-chuc-nang" data-step="danh-sach-chuc-nang:3"><span class="so">✕</span>Bỏ làm nổi bật</label>
+      <p class="chu-phu" data-id="goi-y-muc-luc" data-feature="danh-sach-chuc-nang">Mỗi lần AI chốt xong một chức năng, nút mới sẽ hiện ở đây.</p>
+    </aside>
+
+    <main class="vung-xem" data-id="vung-xem" data-feature="che-do-thu che-do-sua">
+      <div class="hang-gian thanh-xem" data-id="thanh-xem" data-feature="che-do-thu che-do-sua">
+        <div class="hang">
+          <div class="cong-tac" data-id="cong-tac-che-do" data-feature="che-do-thu che-do-sua">
+            <input type="radio" name="che-do" id="che-do-thu" checked data-id="chon-che-do-thu" data-feature="che-do-thu">
+            <label for="che-do-thu" data-id="nut-che-do-thu" data-feature="che-do-thu" data-step="che-do-thu:1">▶ Thử</label>
+            <input type="radio" name="che-do" id="che-do-sua" data-id="chon-che-do-sua" data-feature="che-do-sua">
+            <label for="che-do-sua" data-id="nut-che-do-sua" data-feature="che-do-sua" data-step="che-do-sua:1">✎ Sửa</label>
+          </div>
+          <div class="cong-tac" data-id="cong-tac-thiet-bi" data-feature="che-do-thu">
+            <input type="radio" name="thiet-bi" id="xem-may-tinh" checked data-id="chon-may-tinh" data-feature="che-do-thu">
+            <label for="xem-may-tinh" data-id="nut-may-tinh" data-feature="che-do-thu" data-step="che-do-thu:2">💻</label>
+            <input type="radio" name="thiet-bi" id="xem-dien-thoai" data-id="chon-dien-thoai" data-feature="che-do-thu">
+            <label for="xem-dien-thoai" data-id="nut-dien-thoai" data-feature="che-do-thu" data-step="che-do-thu:2">📱</label>
+          </div>
+        </div>
+        <div class="hang">
+          <button class="nut-phu chi-khi-sua" type="button" data-id="nut-hoan-tac" data-feature="che-do-sua" data-action="thong-bao" data-message="Đã hoàn tác thay đổi vừa rồi">↶ Hoàn tác</button>
+          <button class="nut chi-khi-sua" type="button" data-id="nut-them-phan" data-feature="che-do-sua" data-step="che-do-sua:3" data-action="mo" data-target="kho-phan">＋ Thêm phần</button>
+        </div>
+      </div>
+
+      <div class="khung-xem" data-id="khung-xem" data-feature="che-do-thu che-do-sua">
+        <div class="xem-dau hang-gian" data-nb="menu dat-mon lien-he" data-id="xem-dau-trang" data-feature="che-do-thu che-do-sua">
+          <span class="xem-ten">☕ Gió Biển</span>
+          <nav><span>Menu</span><span>Đặt món</span><span>Liên hệ</span></nav>
+          <button class="xem-nut-vien" type="button" data-id="xem-nut-gio" data-feature="che-do-thu" data-action="mo" data-target="xem-gio-hang">🛍 Giỏ (2)</button>
+        </div>
+
+        <div class="xem-anh-lon dang-chon" data-nb="menu" data-id="xem-anh-lon" data-feature="che-do-thu che-do-sua">
+          <div class="thanh-sua-nho chi-khi-sua" data-id="thanh-sua-nho" data-feature="che-do-sua" data-step="che-do-sua:1">
+            <button type="button" data-id="nut-sua-chu" data-feature="che-do-sua" data-action="thong-bao" data-message="Bấm vào chữ để gõ lại">Sửa chữ</button>
+            <button type="button" data-id="nut-doi-mau" data-feature="che-do-sua" data-action="thong-bao" data-message="Chọn màu mới cho phần này">Đổi màu</button>
+            <button type="button" data-id="nut-nhan-doi" data-feature="che-do-sua" data-action="thong-bao" data-message="Đã nhân đôi phần này">Nhân đôi</button>
+            <button type="button" data-id="nut-xoa-phan" data-feature="che-do-sua" data-action="thong-bao" data-message="Đã xóa phần này">Xóa</button>
+          </div>
+          <h2>Cà phê muối chuẩn vị biển</h2>
+          <p>Rang mộc mỗi sáng · Mở cửa 6:30 – 22:00</p>
+          <br>
+          <button class="xem-nut" type="button" data-id="xem-nut-xem-menu" data-feature="che-do-thu" data-action="thong-bao" data-message="Kéo xuống để xem menu">Xem menu</button>
+        </div>
+
+        <div class="xem-phan" data-nb="menu dat-mon" data-id="xem-phan-menu" data-feature="che-do-thu che-do-sua">
+          <h3>Menu hôm nay</h3>
+          <div class="xem-luoi dang-boi-den" data-id="xem-luoi-mon" data-feature="che-do-thu che-do-sua">
+            <div class="xem-the" data-id="xem-mon-ca-phe-muoi" data-feature="che-do-thu">
+              <div class="anh">☕</div>
+              <div class="than"><b>Cà phê muối</b><div class="gia">29.000đ</div>
+              <button class="xem-nut" type="button" data-id="xem-them-ca-phe-muoi" data-feature="che-do-thu" data-action="thong-bao" data-message="Đã thêm Cà phê muối vào giỏ">Thêm vào giỏ</button></div>
+            </div>
+            <div class="xem-the" data-id="xem-mon-bac-xiu" data-feature="che-do-thu">
+              <div class="anh">🥛</div>
+              <div class="than"><b>Bạc xỉu</b><div class="gia">32.000đ</div>
+              <button class="xem-nut" type="button" data-id="xem-them-bac-xiu" data-feature="che-do-thu" data-action="thong-bao" data-message="Đã thêm Bạc xỉu vào giỏ">Thêm vào giỏ</button></div>
+            </div>
+            <div class="xem-the" data-id="xem-mon-tra-dao" data-feature="che-do-thu">
+              <div class="anh">🍑</div>
+              <div class="than"><b>Trà đào cam sả</b><div class="gia">35.000đ</div>
+              <button class="xem-nut" type="button" data-id="xem-them-tra-dao" data-feature="che-do-thu" data-action="thong-bao" data-message="Đã thêm Trà đào cam sả vào giỏ">Thêm vào giỏ</button></div>
+            </div>
+            <div class="xem-the" data-id="xem-mon-cold-brew" data-feature="che-do-thu">
+              <div class="anh">🧊</div>
+              <div class="than"><b>Cold brew cam</b><div class="gia">39.000đ</div>
+              <button class="xem-nut" type="button" data-id="xem-them-cold-brew" data-feature="che-do-thu" data-action="thong-bao" data-message="Đã thêm Cold brew cam vào giỏ">Thêm vào giỏ</button></div>
+            </div>
+          </div>
+          <div class="o-ai-canh chi-khi-sua khoi" data-id="o-ai-canh" data-feature="che-do-sua" data-step="che-do-sua:2">
+            <b>✨ Nhờ AI sửa phần đã bôi đen</b>
+            <div class="chu-phu">Đang chọn: Lưới món (4 thẻ)</div>
+            <div class="hang">
+              <input class="o-dien" value="Đổi thành 3 cột, ảnh món bo tròn" data-id="o-nhap-ai-canh" data-feature="che-do-sua">
+              <button class="nut" type="button" data-id="nut-gui-ai-canh" data-feature="che-do-sua" data-action="thong-bao" data-message="AI đang sửa đúng phần bạn đã chọn…">Sửa</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="xem-phan" data-nb="dat-mon" data-id="xem-phan-dat-mon" data-feature="che-do-thu che-do-sua">
+          <h3>Đặt món mang về</h3>
+          <input class="xem-o" placeholder="Tên của bạn, ví dụ: Nguyễn Thu Hà" data-id="xem-o-ten" data-feature="che-do-thu">
+          <input class="xem-o" placeholder="Số điện thoại, ví dụ: 0905 123 456" data-id="xem-o-sdt" data-feature="che-do-thu">
+          <input class="xem-o" placeholder="Giờ ghé lấy, ví dụ: 8:15 sáng" data-id="xem-o-gio" data-feature="che-do-thu">
+          <button class="xem-nut" type="button" data-id="xem-nut-dat" data-feature="che-do-thu" data-action="thong-bao" data-message="Đặt món thành công! Quán sẽ gọi xác nhận">Đặt món</button>
+        </div>
+
+        <div class="xem-chan" data-nb="lien-he" data-id="xem-chan-trang" data-feature="che-do-thu che-do-sua">
+          <b>Cà phê Gió Biển</b><br>
+          📍 24 Trần Phú, Lộc Thọ, Nha Trang · ☎ 0258 382 4567 · Mở cửa 6:30 – 22:00
+        </div>
+
+        <div class="xem-gio" hidden data-id="xem-gio-hang" data-feature="che-do-thu">
+          <div>
+            <div class="hang-gian"><b>Giỏ của bạn</b>
+              <button class="nut-tron" type="button" data-id="xem-dong-gio" data-feature="che-do-thu" data-action="dong" data-target="xem-gio-hang">✕</button></div>
+            <br>
+            <div class="hang-gian"><span>Cà phê muối × 1</span><b>29.000đ</b></div>
+            <div class="hang-gian"><span>Bạc xỉu × 1</span><b>32.000đ</b></div>
+            <hr>
+            <div class="hang-gian"><b>Tổng</b><b>61.000đ</b></div>
+            <br>
+            <button class="xem-nut" type="button" data-id="xem-nut-thanh-toan" data-feature="che-do-thu" data-action="dong" data-target="xem-gio-hang">Đi tới đặt món</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <aside class="kho-phan" hidden data-id="kho-phan" data-feature="che-do-sua">
+    <div class="hang-gian">
+      <h3>Thêm phần</h3>
+      <button class="nut-tron" type="button" data-id="nut-dong-kho-phan" data-feature="che-do-sua" data-action="dong" data-target="kho-phan">✕</button>
+    </div>
+    <div class="cong-tac" data-id="tab-kho-phan" data-feature="che-do-sua">
+      <input type="radio" name="tab-kho" id="tab-co-san" checked data-id="chon-tab-co-san" data-feature="che-do-sua">
+      <label for="tab-co-san" data-id="nut-tab-co-san" data-feature="che-do-sua">Có sẵn</label>
+      <input type="radio" name="tab-kho" id="tab-cua-toi" data-id="chon-tab-cua-toi" data-feature="che-do-sua">
+      <label for="tab-cua-toi" data-id="nut-tab-cua-toi" data-feature="che-do-sua">Của tôi</label>
+    </div>
+    <div class="tab-co-san" data-id="noi-dung-co-san" data-feature="che-do-sua">
+      <p class="chu-phu">Kéo một phần thả vào web.</p><br>
+      <div class="luoi-phan" data-id="luoi-phan-co-san" data-feature="che-do-sua">
+        <div class="manh-phan" data-id="manh-chu" data-feature="che-do-sua"><span>🔤</span>Chữ</div>
+        <div class="manh-phan" data-id="manh-anh" data-feature="che-do-sua"><span>🖼️</span>Ảnh</div>
+        <div class="manh-phan" data-id="manh-nut" data-feature="che-do-sua"><span>🔘</span>Nút</div>
+        <div class="manh-phan" data-id="manh-the-mon" data-feature="che-do-sua"><span>🍰</span>Thẻ món</div>
+        <div class="manh-phan" data-id="manh-bang-gia" data-feature="che-do-sua"><span>💲</span>Bảng giá</div>
+        <div class="manh-phan" data-id="manh-o-dien" data-feature="che-do-sua"><span>📝</span>Ô điền</div>
+        <div class="manh-phan" data-id="manh-ban-do" data-feature="che-do-sua"><span>📍</span>Bản đồ</div>
+        <div class="manh-phan" data-id="manh-cam-nhan" data-feature="che-do-sua"><span>💬</span>Cảm nhận khách</div>
+      </div>
+    </div>
+    <div class="tab-cua-toi" data-id="noi-dung-cua-toi" data-feature="che-do-sua" data-step="che-do-sua:4">
+      <button class="nut" type="button" style="width:100%" data-id="nut-tao-phan-ai" data-feature="che-do-sua" data-action="bat-tat" data-target="o-tao-phan-ai">✨ Tạo phần mới cùng AI</button>
+      <div class="the" hidden style="margin-top:10px" data-id="o-tao-phan-ai" data-feature="che-do-sua">
+        <b>Tả phần bạn muốn</b>
+        <textarea class="o-dien" rows="3" style="margin:8px 0" placeholder="Ví dụ: thẻ món có ảnh tròn, giá màu cam, có nhãn 'Bán chạy'" data-id="o-mo-ta-phan" data-feature="che-do-sua"></textarea>
+        <button class="nut" type="button" data-id="nut-gui-tao-phan" data-feature="che-do-sua" data-action="thong-bao" data-message="AI đang tạo phần mới, xong sẽ lưu vào Của tôi">Tạo</button>
+      </div>
+      <br>
+      <div class="luoi-phan" data-id="luoi-phan-cua-toi" data-feature="che-do-sua">
+        <div class="manh-phan" data-id="manh-the-mon-tron" data-feature="che-do-sua"><span>🟠</span>Thẻ món ảnh tròn
+          <button class="nut-tai-phan" type="button" title="Tải phần này về" data-id="nut-tai-phan-the-mon-tron" data-feature="che-do-sua" data-step="che-do-sua:5" data-action="thong-bao" data-message="Đang tải the-mon-anh-tron.zip">⬇</button></div>
+        <div class="manh-phan" data-id="manh-bang-combo" data-feature="che-do-sua"><span>🎁</span>Combo sáng
+          <button class="nut-tai-phan" type="button" title="Tải phần này về" data-id="nut-tai-phan-combo" data-feature="che-do-sua" data-step="che-do-sua:5" data-action="thong-bao" data-message="Đang tải combo-sang.zip">⬇</button></div>
+      </div>
+      <label class="nut-phu" style="margin-top:10px;width:100%" data-id="nut-them-phan-tu-file" data-feature="che-do-sua" data-step="che-do-sua:6">
+        <input type="file" accept=".zip" hidden data-id="chon-file-phan" data-feature="che-do-sua">
+        ⬆ Thêm phần từ dự án khác
+      </label>
+    </div>
+  </aside>
+
+  <div class="the chat-noi" hidden data-id="chat-noi" data-feature="danh-sach-chuc-nang chat-tao-giao-dien">
+    <div class="hang-gian"><b>Trò chuyện với AI</b>
+      <button class="nut-tron" type="button" data-id="nut-dong-chat-noi" data-feature="chat-tao-giao-dien" data-action="dong" data-target="chat-noi">✕</button></div>
+    <br>
+    <div class="dong-chat" data-id="dong-chat-noi" data-feature="chat-tao-giao-dien">
+      <div class="tin tin-ai">Giao diện đã xong! Bạn bấm thử các nút nhé. Muốn thêm chức năng gì cứ nói mình.</div>
+      <div class="tin tin-toi">Thêm phần khuyến mãi cuối tuần.</div>
+      <div class="tin tin-he-thong">✅ Sẽ thêm chức năng 4. Khuyến mãi</div>
+    </div>
+    <div class="o-go" data-id="o-go-chat-noi" data-feature="chat-tao-giao-dien">
+      <input class="o-dien" placeholder="Nhắn cho AI…" data-id="o-nhap-chat-noi" data-feature="chat-tao-giao-dien">
+      <button class="nut" type="button" data-id="nut-gui-chat-noi" data-feature="chat-tao-giao-dien" data-action="thong-bao" data-message="Đã gửi cho AI">Gửi</button>
+    </div>
+  </div>
+  <button class="bong-chat" type="button" data-id="bong-chat" data-feature="danh-sach-chuc-nang chat-tao-giao-dien" data-action="bat-tat" data-target="chat-noi">💬</button>
+
+  <div class="o-bat-len" hidden data-id="o-xoa-chuc-nang" data-feature="danh-sach-chuc-nang">
+    <div class="the">
+      <h3>⚠️ Xoá cả chức năng này?</h3>
+      <p class="chu-phu" style="margin:8px 0 18px">Mọi phần thuộc chức năng <b data-id="ten-chuc-nang-xoa" data-feature="danh-sach-chuc-nang">Đặt món</b> trên web sẽ bị xoá theo. Bạn có chắc không?</p>
+      <div class="hang">
+        <button class="nut-phu" type="button" data-id="nut-huy-xoa" data-feature="danh-sach-chuc-nang" data-action="dong" data-target="o-xoa-chuc-nang">Thôi, giữ lại</button>
+        <button class="nut nut-nguy-hiem" type="button" data-id="nut-xac-nhan-xoa" data-feature="danh-sach-chuc-nang" data-step="danh-sach-chuc-nang:5" data-action="dong" data-target="o-xoa-chuc-nang">Xoá chức năng</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="o-bat-len" hidden data-id="o-tai-ve" data-feature="tai-ve">
+    <div class="the">
+      <div class="hang-gian"><h3>🎉 Giao diện của bạn đã sẵn sàng</h3>
+        <button class="nut-tron" type="button" data-id="nut-dong-tai-ve" data-feature="tai-ve" data-action="dong" data-target="o-tai-ve">✕</button></div>
+      <p class="chu-phu" style="margin:8px 0 18px">giao-dien-ca-phe-gio-bien.zip · 3 chức năng</p>
+      <div class="hang" data-step="tai-ve:3" data-id="hang-nut-tai-ve" data-feature="tai-ve">
+        <button class="nut-phu" type="button" data-id="nut-tai-zip" data-feature="tai-ve" data-action="thong-bao" data-message="Đang tải giao-dien-ca-phe-gio-bien.zip">⬇ Tải file .zip</button>
+        <button class="nut" type="button" data-id="nut-mang-sang-trien-khai" data-feature="tai-ve trien-khai-y-tuong" data-action="chuyen-trang" data-target="trang-trien-khai">🚀 Mang sang Triển khai ý tưởng</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-page hidden data-id="trang-them-khung" data-feature="them-khung">
+  <header class="dau-trang" data-id="dau-trang-them-khung" data-feature="chung">
+    <div class="hang-gian">
+      <div class="hang">
+        <button class="nut-phu" type="button" data-id="nut-quay-lai-kho-khung" data-feature="them-khung" data-action="chuyen-trang" data-target="trang-tao-giao-dien">← Quay lại</button>
+        <div class="logo-chu" data-id="logo-them-khung" data-feature="chung">web<b>NO</b>code</div>
+      </div>
+      <span class="chu-phu" data-id="duong-dan-them-khung" data-feature="them-khung">Kho khung mẫu · Thêm khung</span>
+    </div>
+  </header>
+  <div class="khu-them-khung khung-trang" data-id="khu-them-khung" data-feature="them-khung">
+    <div class="the" data-id="form-them-khung" data-feature="them-khung" data-step="them-khung:2">
+      <h2>Thêm khung mẫu mới</h2>
+      <p class="chu-phu" style="margin:4px 0 16px">Tải lên một folder giao diện (.zip có index.html). Mã khung tự tạo theo nhóm.</p>
+      <label class="nhan-o">Nhóm
+        <select class="o-dien" data-id="chon-nhom-khung" data-feature="them-khung">
+          <option>🛒 Bán hàng</option><option>📊 Quản lý</option><option>🙂 Cá nhân</option><option>📅 Đặt lịch</option><option>📣 Landing page</option>
+        </select></label>
+      <label class="nhan-o">Tên khung
+        <input class="o-dien" placeholder="Ví dụ: Tiệm bánh mì" data-id="o-ten-khung" data-feature="them-khung"></label>
+      <label class="nhan-o">Mô tả ngắn
+        <input class="o-dien" placeholder="Ví dụ: Ảnh bánh lớn, menu theo buổi, đặt trước" data-id="o-mo-ta-khung" data-feature="them-khung"></label>
+      <label class="o-tha" data-id="o-tha-khung" data-feature="them-khung">
+        <input type="file" accept=".zip" data-id="chon-file-khung" data-feature="them-khung">
+        <div class="bieu-tuong">🗂️</div><b>File khung (.zip)</b>
+        <div class="chu-phu">Thả file vào đây hoặc bấm để chọn</div>
+      </label>
+      <div class="hang" style="margin-top:14px">
+        <span class="nhan" data-id="ma-khung-moi" data-feature="them-khung">Mã sẽ là BH-03</span>
+        <button class="nut" type="button" data-id="nut-luu-khung" data-feature="them-khung" data-step="them-khung:3" data-action="thong-bao" data-message="Đã thêm khung BH-03 vào kho">Thêm vào kho</button>
+      </div>
+    </div>
+    <div class="the" data-id="ds-khung-co-san" data-feature="them-khung">
+      <h3>Khung đã có</h3>
+      <div class="dong-file" data-id="dong-khung-bh01" data-feature="them-khung"><span>🛒</span><span class="ten">BH-01 · Quán cà phê</span>
+        <button type="button" title="Xoá khung" data-id="nut-xoa-khung-bh01" data-feature="them-khung" data-action="thong-bao" data-message="Đã xoá khung BH-01 khỏi kho">✕</button></div>
+      <div class="dong-file" data-id="dong-khung-bh02" data-feature="them-khung"><span>🛒</span><span class="ten">BH-02 · Shop đồ ăn vặt</span>
+        <button type="button" title="Xoá khung" data-id="nut-xoa-khung-bh02" data-feature="them-khung" data-action="thong-bao" data-message="Đã xoá khung BH-02 khỏi kho">✕</button></div>
+      <div class="dong-file" data-id="dong-khung-ql01" data-feature="them-khung"><span>📊</span><span class="ten">QL-01 · Quản lý đơn hàng</span>
+        <button type="button" title="Xoá khung" data-id="nut-xoa-khung-ql01" data-feature="them-khung" data-action="thong-bao" data-message="Đã xoá khung QL-01 khỏi kho">✕</button></div>
+      <p class="chu-phu" style="margin-top:8px">… và 7 khung khác</p>
+    </div>
+  </div>
+</section>
+
+<section data-page hidden data-id="trang-trien-khai" data-feature="trien-khai-y-tuong">
+  <header class="dau-trang" data-id="dau-trang-trien-khai" data-feature="chung">
+    <div class="hang-gian">
+      <div class="hang">
+        <button class="nut-phu" type="button" data-id="nut-quay-lai-trien-khai" data-feature="trien-khai-y-tuong" data-action="chuyen-trang" data-target="trang-chon-huong">← Quay lại</button>
+        <div class="logo-chu" data-id="logo-trien-khai" data-feature="chung">web<b>NO</b>code</div>
+      </div>
+      <span class="chu-phu" data-id="duong-dan-trien-khai" data-feature="trien-khai-y-tuong">Bước 2 · Triển khai ý tưởng</span>
+    </div>
+  </header>
+  <div class="khu-trien-khai" data-id="khu-trien-khai" data-feature="trien-khai-y-tuong">
+    <div class="cot-file" data-id="cot-file" data-feature="trien-khai-y-tuong">
+      <div data-id="khoi-giao-dien" data-feature="trien-khai-y-tuong" data-step="trien-khai-y-tuong:1">
+        <label class="o-tha" data-id="o-tha-giao-dien" data-feature="trien-khai-y-tuong">
+          <input type="file" accept=".zip" data-id="chon-file-zip" data-feature="trien-khai-y-tuong">
+          <div class="bieu-tuong">📁</div>
+          <b>Giao diện</b>
+          <div class="chu-phu">Thả file .zip vào đây hoặc bấm để chọn</div>
+        </label>
+        <label class="nut-phu" style="margin-top:8px;width:100%" data-id="nut-chon-folder" data-feature="trien-khai-y-tuong">
+          <input type="file" webkitdirectory hidden data-id="chon-folder-giao-dien" data-feature="trien-khai-y-tuong">
+          Hoặc chọn cả folder giao diện
+        </label>
+        <div class="ds-file" data-id="ds-file-giao-dien" data-feature="trien-khai-y-tuong">
+          <div class="dong-file" data-id="file-zip-giao-dien" data-feature="trien-khai-y-tuong"><span>🗜️</span><span class="ten">giao-dien-ca-phe-gio-bien.zip</span>
+            <button type="button" data-id="nut-bo-file-zip" data-feature="trien-khai-y-tuong" data-action="dong" data-target="file-zip-giao-dien">✕</button></div>
+        </div>
+      </div>
+      <div data-id="khoi-nghiep-vu" data-feature="trien-khai-y-tuong" data-step="trien-khai-y-tuong:2">
+        <label class="o-tha" data-id="o-tha-nghiep-vu" data-feature="trien-khai-y-tuong">
+          <input type="file" multiple data-id="chon-file-nghiep-vu" data-feature="trien-khai-y-tuong">
+          <div class="bieu-tuong">📄</div>
+          <b>File nghiệp vụ</b>
+          <div class="chu-phu">Excel, Word, ảnh mẫu đơn, bảng giá… thả được nhiều file</div>
+        </label>
+        <div class="ds-file" data-id="ds-file-nghiep-vu" data-feature="trien-khai-y-tuong">
+          <div class="dong-file" data-id="file-bang-gia" data-feature="trien-khai-y-tuong"><span>📊</span><span class="ten">bang-gia-thang-12.xlsx</span>
+            <button type="button" data-id="nut-bo-file-bang-gia" data-feature="trien-khai-y-tuong" data-action="dong" data-target="file-bang-gia">✕</button></div>
+          <div class="dong-file" data-id="file-phieu-order" data-feature="trien-khai-y-tuong"><span>🖼️</span><span class="ten">phieu-order-viet-tay.jpg</span>
+            <button type="button" data-id="nut-bo-file-phieu" data-feature="trien-khai-y-tuong" data-action="dong" data-target="file-phieu-order">✕</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="the chat-lon" data-id="chat-trien-khai" data-feature="trien-khai-y-tuong" data-step="trien-khai-y-tuong:3">
+      <div class="hang-gian"><b>Trò chuyện với AI</b><span class="nhan">Đã đọc 3 file</span></div>
+      <br>
+      <div class="dong-chat" data-id="dong-chat-trien-khai" data-feature="trien-khai-y-tuong">
+        <div class="tin tin-ai">Mình đã xem giao diện quán Gió Biển và bảng giá tháng 12 của bạn. Giờ mình hỏi thêm về cách quán vận hành nhé.</div>
+        <div class="tin tin-ai">Khi khách đặt món trên web, ai trong quán sẽ là người nhận đơn và gọi lại xác nhận?</div>
+        <div class="tin tin-toi">Chị Lan thu ngân nhận, gọi lại trong 5 phút.</div>
+        <div class="tin tin-ai">Rõ rồi. Trên phiếu order viết tay mình thấy có ghi "ít đá, ít ngọt". Khách đặt online có cần chọn mấy cái đó không?</div>
+      </div>
+      <div class="o-go" data-id="o-go-trien-khai" data-feature="trien-khai-y-tuong">
+        <input class="o-dien" placeholder="Trả lời AI…" data-id="o-nhap-trien-khai" data-feature="trien-khai-y-tuong">
+        <button class="nut" type="button" data-id="nut-gui-trien-khai" data-feature="trien-khai-y-tuong" data-action="thong-bao" data-message="Đã gửi cho AI">Gửi</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="hanh-vi.js"></script>
+</body>
+</html>

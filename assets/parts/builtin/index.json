@@ -1,0 +1,10 @@
+[
+  { "id": "chu", "name": "Chữ", "icon": "🔤" },
+  { "id": "anh", "name": "Ảnh", "icon": "🖼️" },
+  { "id": "nut", "name": "Nút", "icon": "🔘" },
+  { "id": "the-mon", "name": "Thẻ món", "icon": "🍰" },
+  { "id": "bang-gia", "name": "Bảng giá", "icon": "💲" },
+  { "id": "o-dien", "name": "Ô điền", "icon": "📝" },
+  { "id": "ban-do", "name": "Bản đồ", "icon": "📍" },
+  { "id": "cam-nhan", "name": "Cảm nhận khách", "icon": "💬" }
+]
