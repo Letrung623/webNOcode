@@ -1,0 +1,55 @@
+/* App-only additions on top of the mockup's base.css (du-an/base.css). Colours only through its variables. */
+
+/* Boot screen */
+.man-mo { min-height: 100vh; gap: 12px; }
+.vong-quay {
+  width: 28px; height: 28px; border-radius: 50%;
+  border: 3px solid var(--mau-chinh-vua); border-top-color: var(--mau-dam);
+  animation: quay .8s linear infinite;
+}
+@keyframes quay { to { transform: rotate(360deg); } }
+
+/* Inline field errors and status */
+.loi-o { display: block; color: var(--mau-loi); font-size: 13px; font-weight: 600; margin-top: 6px; }
+.o-key .loi-o { margin-top: 8px; }
+.nhan-loi { background: var(--mau-mo); color: var(--mau-loi); }
+.nut:disabled, .nut-phu:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+
+/* Frame chips: base.css only shows them for the 10 mockup codes; the app shows the one it renders. */
+.chip-khung.hien { display: inline-flex; }
+.khung-trong { padding: 18px 0; }
+.the-khung.bi-khoa { cursor: not-allowed; opacity: .7; }
+.the-khung.bi-khoa:hover { border-color: var(--mau-vien); }
+.the-khung.bi-khoa:has(input:checked) { opacity: 1; }
+
+/* Live thumbnails: the site renders at 1000px wide and is scaled down to the card */
+.anh-nho.anh-song { padding: 0; display: block; position: relative; overflow: hidden; background: var(--mau-the); }
+.anh-song iframe {
+  position: absolute; top: 0; left: 0; width: 1000px; height: 600px; border: 0;
+  transform-origin: 0 0; pointer-events: none; background: var(--mau-the);
+}
+
+/* Logo box with a thumbnail */
+.o-logo .anh-logo { max-width: 100%; max-height: 96px; object-fit: contain; border-radius: var(--bo-goc-nho); }
+
+/* Chat extras */
+.tin { white-space: pre-wrap; overflow-wrap: anywhere; }
+.bi-ngat { opacity: .7; font-style: italic; }
+.dinh-kem { font-size: 12px; opacity: .85; }
+.the-dac-ta { border: 1.5px solid var(--mau-chinh); cursor: pointer; font: inherit; font-weight: 700; color: var(--mau-dam-hon); text-align: left; }
+.the-dac-ta:hover { background: var(--mau-chinh-vua); }
+.dang-go { display: inline-flex; gap: 3px; }
+.dang-go span { animation: nhay 1s infinite; }
+.dang-go span:nth-child(2) { animation-delay: .15s; }
+.dang-go span:nth-child(3) { animation-delay: .3s; }
+@keyframes nhay { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+.khu-chat-duoi .dong-chat { min-height: 90px; }
+
+/* Workspace preview iframe */
+.khung-site { display: block; width: 100%; height: calc(100vh - 175px); min-height: 420px; border: 0; background: var(--mau-the); }
+.xem-trong { padding: 60px 24px; text-align: center; }
+.manh-phan[draggable="true"] { user-select: none; }
+
+/* Frame list on S-05 scrolls */
+.ds-khung { max-height: calc(100vh - 140px); overflow: auto; }
+.ds-khung .dong-file + .dong-file { margin-top: 6px; }

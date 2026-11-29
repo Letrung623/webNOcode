@@ -9,3 +9,6 @@ coverage/
 test-results/
 playwright-report/
 src/generated/
+dist-worker/
+dist-e2e/
+preview*.log

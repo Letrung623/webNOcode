@@ -8,6 +8,7 @@ import { schemaSql, shippedAssets } from '../api/assets';
 import { IdbFileStore } from '../api/store/idb';
 import { AesGcmSecrets } from '../api/secrets';
 import { AnthropicProvider } from '../api/ai/anthropic';
+import { DemoProvider } from '../api/ai/demo';
 import type { Db } from '../api/db/client';
 
 export interface ApiHost { fetch(req: Request): Promise<Response> }
@@ -15,7 +16,7 @@ export interface ApiHost { fetch(req: Request): Promise<Response> }
 const SECRET_KEY = 'webnocode-secret-key';
 
 async function boot(): Promise<ApiHost> {
-  const pg = await PGlite.create('idb://webnocode');
+  const pg = await PGlite.create(import.meta.env.VITE_FAKE_AI === '1' ? 'idb://webnocode-e2e' : 'idb://webnocode');
   await pg.exec(schemaSql);
   const db = drizzle(pg, { schema }) as unknown as Db;
   let raw = localStorage.getItem(SECRET_KEY);
@@ -23,7 +24,8 @@ async function boot(): Promise<ApiHost> {
   const deps = {
     db,
     files: new IdbFileStore(),
-    ai: new AnthropicProvider({ browser: true }),
+    // VITE_FAKE_AI=1 builds (e2e only) swap Claude for a scripted provider.
+    ai: import.meta.env.VITE_FAKE_AI === '1' ? new DemoProvider() : new AnthropicProvider({ browser: true }),
     secrets: await AesGcmSecrets.fromRawBase64(raw),
     assets: shippedAssets,
     now: () => new Date(),
