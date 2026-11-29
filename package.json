@@ -14,7 +14,9 @@
     "dev:worker": "npm run gen && wrangler dev --ip 127.0.0.1 --persist-to ./data",
     "build:worker": "npm run gen && wrangler deploy --dry-run --outdir dist-worker",
     "deploy:worker": "npm run gen && wrangler deploy",
-    "db:up": "docker compose up -d"
+    "db:up": "docker compose up -d",
+    "build:e2e": "npm run gen && vite build --mode e2e --outDir dist-e2e",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.1",
@@ -31,6 +33,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261129.1",
+    "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
